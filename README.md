@@ -8,9 +8,11 @@
 
 <p align="center">
   <a href="https://denverdev-jdchp.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0A3CFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:denver0504.marbida@gmail.com"><img src="https://img.shields.io/badge/Email-0086E6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="mailto:denver0504.marbida@gmail.com"><img src="https://img.shields.io/badge/Open_to_work-00A37F?style=for-the-badge" alt="Open to work"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=denver0504.marbida@gmail.com"><img src="https://img.shields.io/badge/Email-0086E6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://denverdev-jdchp.vercel.app/#contact"><img src="https://img.shields.io/badge/Open_to_work-00A37F?style=for-the-badge" alt="Open to work"></a>
 </p>
+
+<p align="center"><code>denver0504.marbida@gmail.com</code></p>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="" width="30" height="30"> About me
 
